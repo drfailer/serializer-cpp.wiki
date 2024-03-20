@@ -1,4 +1,4 @@
-# Serialize composed classes
+# Serialize nested classes
 
 For nested classes, it works exactly the same way as for the [simple classes](Simple-Class). However, the nested class must implement a **copy constructor** and an **affectation operator**.
 
