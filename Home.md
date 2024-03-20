@@ -21,6 +21,6 @@ Static arrays are not supported yet, you must use the iterable containers of the
 This wiki is divided in sections explaining various use cases of the library.
 
 - [Serialize a simple class](Simple-Class)
-- [Serialize a nested class](Composed-Classes)
+- [Serialize a nested class](Nested-Classes)
 - [Polymorphic objects](Polymorphism)
 - [Add support for external types](External-Types)
