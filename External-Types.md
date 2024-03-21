@@ -50,3 +50,7 @@ class QtClass {
     QString str;
 }
 ```
+
+## With inheritance
+
+We can use `SERIALIZABLE_CUSTOM(Convertor, Super, ...)` if we want to specify a super class.
