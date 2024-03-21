@@ -9,7 +9,7 @@ To define conversion function, we use two macros:
 
 Here, `MyType` is the type we want to add the support for and `str` is the string the deserialization function takes as input.
 
-To use this convertor, we have to replace the `SERIALIZABLE` macro with `SERIALIZABLE_WITH_CONVERTO` in the classes. This new macro works similarly to the first one but it takes the type of the convertor as first argument.
+To use this convertor, we have to replace the `SERIALIZABLE` macro with `SERIALIZABLE_WITH_CONVERTOR` in the classes. This new macro works similarly to the first one but it takes the type of the convertor as first argument.
 
 ## Example
 
