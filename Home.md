@@ -16,7 +16,7 @@ The parser's efficiency is not optimal for now, so this may be an issue if the c
 
 Static arrays are not supported yet, you must use the iterable containers of the standard library.
 
-We currently have an issue with `QObject` from the `Qt` framework. Our library will work in a `Qt` project but it should not be used to serialize classes that inherits from `QObject`.
+I currently have an issue with `QObject` from the `Qt` framework. The library will work in a `Qt` project but it should not be used to serialize classes that inherits from `QObject`.
 
 ## Use cases
 
