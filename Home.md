@@ -22,5 +22,6 @@ This wiki is divided in sections explaining various use cases of the library.
 
 - [Serialize a simple class](Simple-Class)
 - [Serialize a nested class](Nested-Classes)
+- [Inheritance](Inheritance)
 - [Polymorphic objects](Polymorphism)
 - [Add support for external types](External-Types)
