@@ -50,3 +50,7 @@ void main(int argc, char** argv) {
 
     assert(s1 == s2)
 ```
+
+## Warning
+
+Everything after the `SERIALIZABLE` macro is private. The public visibility must be specified even when the `struct` keyword is used to define objects.
