@@ -4,7 +4,7 @@ The convertor is a class in which we have the macro `CONVERTOR` at the end. This
 
 To define conversion function, we use two macros:
 
-- `serialize_custom_type(const MyType &elt)` ().
+- `serialize_custom_type(const MyType &elt)`.
 - `deserialize_custom_type(MyType, const std::string& str)`
 
 Here, `MyType` is the type we want to add the support for and `str` is the string the deserialization function takes as input.
