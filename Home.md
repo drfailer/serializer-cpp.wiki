@@ -1,10 +1,10 @@
 # Wiki: serializer-cpp
 
+`serializer-cpp` is a template library that uses templates and concepts (C++20) to generate serialization and deserialization for C++ classes.
+
 ## Recommendations
 
 The purpose of this library was to be able to serialize and deserialize objects by writing as little code as possible. This project is more a POC than a real library, however it's completely usable in most cases, especially if the objective is to setup serialization very quickly. Most of the types of the standard library are supported and the library offers the possibility to add support for external types (cf [convertor](External-Types)).
-
-This library is composed by only header files, so it is easy to install.
 
 ### Limits
 
