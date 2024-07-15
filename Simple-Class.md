@@ -25,7 +25,7 @@ class Simple {
 };
 ```
 
-The `SERIALIZE` macro adds this functions to the class:
+The `SERIALIZABLE` macro adds this functions to the class:
 
 - `std::string serialize()`: serializes the object and returns the result as a string.
 - `void deserialize(std:string)`: deserializes the object using the given string.
@@ -54,4 +54,5 @@ void main(int argc, char** argv) {
 
 ## Warning
 
-Everything after the `SERIALIZABLE` macro is private. The public visibility must be specified even when the `struct` keyword is used to define objects.
+- The `SERIALIZABLE` macro **must** be private.
+- The members are serialized in the same order they appear in the `SERIALIZER` macro.
