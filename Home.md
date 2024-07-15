@@ -10,3 +10,4 @@
 - [Add support for external types](External-Types)
 - [Polymorphic objects](Polymorphism)
 - [Serialize arrays](Arrays)
+- [Running function during the serialization](Functions)
