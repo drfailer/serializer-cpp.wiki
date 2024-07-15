@@ -1,39 +1,44 @@
 # Using a convertor
 
-The convertor is a class in which we have the macro `CONVERTOR` at the end. This class will contain all the additional `serialize` or `deserialize` functions we need to handle types that are not supported by the library.
+The convertor is a class that inherits from `serializer::Convertor`. In the convertor, we have to specify all the new supported types in the template parameters of the default convertor. For instance, if we want to add the support for the types `External1` and `External2`, here is what we would write:
 
-To define conversion function, we use two macros:
+```cpp
+struct MyConvertor : serializer::Convertor<External1, External2> {
+    // External 1
+    std::string &serialize(External1 const &, std::string &str) const override { ... }
+    External1 deserialize(std::string_view &str, External1 &) override { ... }
+    // External 2
+    std::string &serialize(External2 const &, std::string &str) const override { ... }
+    External2 deserialize(std::string_view &str, External2 &) override { ... }
+};
+```
 
-- `serialize_custom_type(const MyType &elt)`.
-- `deserialize_custom_type(MyType, const std::string& str)`
-
-Here, `MyType` is the type we want to add the support for and `str` is the string the deserialization function takes as input.
-
-To use this convertor, we have to replace the `SERIALIZABLE` macro with `SERIALIZABLE_WITH_CONVERTOR` in the classes. This new macro works similarly to the first one but it takes the type of the convertor as first argument.
+For each type, we have to override the corresponding `serialize` and `deserialize` functions (these are pure virtual by default). In these functions, we can call the `serialize_` and `deserialize_` functions of the default convertor (notice the `_` at the end) if we need to.
 
 ## Example
 
 ### Convertor
 
-In this example, we will add the support for `QString` from the `Qt` framework. This type will be treated like strings. The `serialize` function will put the content of the string between `"` and the `deserialize` function will get the value back by removing the double quotes.
+In this example, we will add the support for `QString` from the `Qt` framework.
 
 ```cpp
-#include "serializer/convertor.hpp"
+#include <serializer/serializable.hpp>
+#include <QString>
 
-struct QtConvertor {
-    deserialize_custom_type(QString, const std::string& str) {
-        return QString::fromUtf8(str.substr(1, str.size() - 2).c_str());
+struct QtConvertor : serializer::Convertor<QString> {
+    std::string &serialize(QString const &qstr, std::string &str) const override {
+        return serialize_(qstr.toStdString(), str);
     }
 
-    serialize_custom_type(const QString &elt) {
-        std::ostringstream oss;
-        oss << "\"" << elt.toStdString() << "\"";
-        return oss.str();
+    QString deserialize(std::string_view &str, QString &qstr) override {
+        std::string result;
+        result = deserialize_(str, result);
+        return qstr;
     }
-
-    CONVERTOR;
 };
 ```
+
+In this example, we use the functions of the default convertor. If we don't want to, we have to modify str, either by using the `append` method to add data (we can use `reinterpret_cast<char *>(&elt)` to convert the element) or by using `substr` on the `string_view` to remove the parsed data.
 
 ### The class
 
