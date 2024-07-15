@@ -9,13 +9,13 @@ For nested classes, it works exactly the same way as for the [simple classes](Si
 class Composed {
     SERIALIZABLE(Simple, int, double);
   public:
-    Composed(const Simple &_s = Simple(0, 0), int _z = 0, double _w = 0.0)
-        : SERIALIZER(s, z, w), s(_s), z(_z), w(_w) {}
+    Composed(const Simple &s = Simple(0, 0), int z = 0, double w = 0.0)
+        : SERIALIZER(s_, z_, w_), s_(s), z_(z), w_(w) {}
     /* ... */
 
   private:
-    Simple s;
-    int z;
-    double w;
+    Simple s_;
+    int z_;
+    double w_;
 };
 ```
