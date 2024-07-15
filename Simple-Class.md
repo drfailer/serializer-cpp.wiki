@@ -46,8 +46,8 @@ void main(int argc, char** argv) {
     assert(s1 == s2)
 
     // with files
-    s.serializeFile("./simple.txt");
-    s2.deserializeFile("./simple.txt");
+    s.serializeFile("./simple.bin");
+    s2.deserializeFile("./simple.bin");
 
     assert(s1 == s2)
 ```
