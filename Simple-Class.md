@@ -15,7 +15,7 @@ class Simple {
   public:
     // we have to call the SERIALIZER in the constructor parameters list
     Simple(int x = 0, double y = 0) : SERIALIZER(x_, y_), x_(x), y_(y) {}
-    Simple(const Simple &other) : Simple(other.x, other.y) {} // we must init the serializer list
+    Simple(const Simple &other) : Simple(other.x_, other.y_) {} // we must init the serializer list so we call the other constructor
 
     /* ... */
 
