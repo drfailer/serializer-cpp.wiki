@@ -14,13 +14,14 @@ class Simple {
     SERIALIZABLE(int, double); // this class can be serialized
   public:
     // we have to call the SERIALIZER in the constructor parameters list
-    Simple(int _x = 0, double _y = 0) : SERIALIZER(x, y), x(_x), y(_y) {}
-    Simple(const Simple &other) : Simple(other.x, other.y) {}
-    ~Simple() = default;
+    Simple(int x = 0, double y = 0) : SERIALIZER(x_, y_), x_(x), y_(y) {}
+    Simple(const Simple &other) : Simple(other.x, other.y) {} // we must init the serializer list
+
+    /* ... */
 
   private:
-    int x;
-    double y;
+    int x_;
+    double y_;
 };
 ```
 
