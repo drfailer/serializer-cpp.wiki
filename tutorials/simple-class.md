@@ -11,7 +11,6 @@ arguments the members that are serialized. In the `Point` class bellow, `x_` and
 class Point {
   public:
     /* ... */
-
     SERIALIZE(x_, y_);
 
   private:
@@ -26,18 +25,17 @@ The macro generate a `serialize` and `deserialize` member functions in the
 class.
 
 ```cpp
-void main(int argc, char** argv) {
-    Point s1{1, 2};
-    Point s2;
-    serializer::Bytes result;
+Point s1{1, 2};
+Point s2;
+serializer::Bytes result;
 
-    // serialize
-    s.serialize(result);
+// serialize
+s.serialize(result);
 
-    // deserialize
-    s2.deserialize(result);
+// deserialize
+s2.deserialize(result);
 
-    assert(s1 == s2)
+assert(s1 == s2)
 ```
 
 The generated functions take two arguments:
@@ -54,7 +52,6 @@ Since `Point` is serializable it will work.
 class Points {
   public:
     /* ... */
-
     SERIALIZE(points_);
 
   private:
