@@ -86,7 +86,34 @@ class SubClass {
 };
 ```
 
+In the classes that use the `SuperClass`, we can use the macro
+`SERIALIZE_CUSTOM` to use the custom serializer.
+
+```cpp
+class SuperCollection {
+  public:
+    /* ... */
+
+    SERIALIZE_CUSTOM(TutoSerializer, elements)
+
+  private:
+    std::vector<SuperClass*> elements;
+};
+```
+
+With `SERIALIZE_CUSTOM`, the type of the bytes buffer in the `serialize` and
+`deserialize` functions is generic. The macro `SER_MEMT` can be used to access
+this type
+
+```cpp
+template <typename MemT>
+using TutoSerializer = serializer::Serializer<MemT, TutoTable>
+/* ... */
+SERIALIZE_CUSTOM(TutoSerializer<SER_MEMT>, elements)
+```
+
 ## Goin further
 
 - [adding support for external type usin custom serializer](external-types.md)
 - [using identifiers](identifiers.md)
+- [Serialization without macros](no-macros.md)

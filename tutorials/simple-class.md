@@ -65,5 +65,5 @@ class Points {
 ## Goin further
 
 - [Inheritance and polymorphism](inheritance.md)
-- [Serialization without macros](no-macros.md)
 - [Trivial types](trivial-types.md)
+- [Serialization without macros](no-macros.md)
