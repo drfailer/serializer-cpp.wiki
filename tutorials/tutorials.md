@@ -1,10 +1,10 @@
 # Tutorials
 
-* [Serialize a class](simple-class.md)
+* [Serialize a class](simple-class)
 * [Trivial types](trivial-types.md)
-* [Handle inheritance and polymorphism](inheritance.md)
-* [Pointers](pointers.md)
-* [Serializing dynamic arrays](arrays.md)
-* [Serializing external types](external-types.md)
-* [Using identifiers](identifiers.md)
-* [No macros](no-macros.md)
+* [Handle inheritance and polymorphism](inheritance)
+* [Pointers](pointers)
+* [Serializing dynamic arrays](arrays)
+* [Serializing external types](external-types)
+* [Using identifiers](identifiers)
+* [No macros](no-macros)
