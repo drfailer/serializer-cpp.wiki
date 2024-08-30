@@ -6,3 +6,4 @@
 * [Super](super)
 * [Type table and identifiers](identifiers)
 * [Serializer functions](functions)
+* [bind](bind)
