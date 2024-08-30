@@ -12,6 +12,7 @@ constexpr size_t serialize(auto &mem, size_t pos = 0) const {
     return serializer::serialize<
         serializer::Serializer<decltype(mem)>>(mem, pos, members...);
 }
+
 constexpr size_t deserialize(auto &mem, size_t pos = 0) {
     return serializer::deserialize<
         serializer::Serializer<decltype(mem)>>(mem, pos, members...);
@@ -42,6 +43,7 @@ constexpr size_t serialize(auto &mem, size_t pos = 0) const {
     return serializer::serializeWithId<MySerializer, decltype(this)>(
         mem, pos, members...);
 }
+
 constexpr size_t deserialize(auto &mem, size_t pos = 0) {
     return serializer::deserializeWithId<MySerializer, decltype(this)>(
         mem, pos, members...);
