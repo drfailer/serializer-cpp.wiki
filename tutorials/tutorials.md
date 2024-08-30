@@ -6,5 +6,9 @@
 * [Pointers](pointers)
 * [Serializing dynamic arrays](arrays)
 * [Serializing external types](external-types)
-* [Using identifiers](identifiers)
 * [No macros](no-macros)
+
+## Advances features
+
+* [Identifiers](../reference/identifiers)
+* [Serializer functions](../reference/functions)

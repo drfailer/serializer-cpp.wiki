@@ -10,3 +10,4 @@ optional and the generated code is very simple and can easily be written by
 hand.
 
 * [tutorial](tutorials/tutorials)
+* [reference](reference/reference)

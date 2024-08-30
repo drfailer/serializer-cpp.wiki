@@ -114,5 +114,4 @@ SERIALIZE_CUSTOM(TutoSerializer<SER_MEMT>, elements)
 ## Goin further
 
 - [adding support for external type usin custom serializer](external-types)
-- [using identifiers](identifiers)
 - [Serialization without macros](no-macros)

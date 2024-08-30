@@ -1,7 +1,7 @@
-# Using identifiers
+# Identifiers
 
-Identifiers are used to handle polymorphism, however, they can be used in other
-ways.
+By default, identifiers are used to handle polymorphism, however, they can be
+used in other ways.
 
 ## The type table
 
@@ -26,7 +26,7 @@ serializer::tools::has_type_v<std::shared_ptr<SubClass>, TutoTable>; // true
 serializer::tools::has_type_v<std::unique_ptr<SubClass>, TutoTable>; // true
 ```
 
-### `hasId`
+## `hasId`
 
 This function can be used to know if the type corresponding to the given id is
 present in the type table.
@@ -93,3 +93,4 @@ the identifier should always be the first element serialized.
 ```cpp
 SERIALIZE(serializer::tools::getId<ThisType>(TypeTable<T>()), members...);
 ```
+
