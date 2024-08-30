@@ -1,7 +1,7 @@
 # Tutorials
 
 * [Serialize a class](simple-class)
-* [Trivial types](trivial-types.md)
+* [Trivial types](trivial-types)
 * [Handle inheritance and polymorphism](inheritance)
 * [Pointers](pointers)
 * [Serializing dynamic arrays](arrays)
