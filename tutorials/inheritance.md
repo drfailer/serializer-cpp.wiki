@@ -78,8 +78,7 @@ class SuperClass {
 class SubClass {
   public:
     /* ... */
-    SERIALIZE_OVERRIDE(TutoSerializer, serializer::tools::super<Mother>(this),
-                       m_);
+    SERIALIZE_OVERRIDE(TutoSerializer, serializer::tools::super<Mother>(this), m_);
 
   private:
     int m_;
