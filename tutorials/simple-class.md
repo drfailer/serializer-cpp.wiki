@@ -59,7 +59,7 @@ class Points {
 }
 ```
 
-## Goin further
+## Going further
 
 - [Inheritance and polymorphism](inheritance.md)
 - [Trivial types](trivial-types.md)
