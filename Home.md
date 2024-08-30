@@ -9,4 +9,4 @@ Despite the fact that the library has been designed with macros, their usage is
 optional and the generated code is very simple and can easily be written by
 hand.
 
-* [tutorial](tutorials/tutorials.md)
+* [tutorial](tutorials/tutorials)
