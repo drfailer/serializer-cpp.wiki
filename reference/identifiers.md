@@ -1,8 +1,3 @@
-# Identifiers
-
-By default, identifiers are used to handle polymorphism, however, they can be
-used in other ways.
-
 ## The type table
 
 The type table is just a struct that contains a list of types. It has two
