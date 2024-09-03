@@ -3,8 +3,6 @@
 The serialize macros are used **in the classes** to generate the code for
 `serialize` and `deserialize` functions in the classes.
 
-__TOC__
-
 ## `SERIALIZE`
 
 Generate the serialize functions using the default serializer.
