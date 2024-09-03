@@ -10,5 +10,5 @@
 
 ## Advances features
 
-* [Identifiers](reference/identifiers)
+* [Identifiers](/reference/identifiers)
 * [Serializer functions](reference/functions)
