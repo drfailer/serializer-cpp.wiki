@@ -74,4 +74,4 @@ default methods of the serializer:
 - `serialize_(auto)`: serialize a element that is supported by default.
 - `deserialize_(auto)`: deserialize a element that is supported by default.
 - `append(const byte_type*, size_t)`: append some bytes to the memory.
-- more explained in the [reference](../reference/reference.md).
+- more explained in the [reference](reference).
