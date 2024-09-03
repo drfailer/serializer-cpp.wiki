@@ -57,7 +57,7 @@ table. The given function must implement a template `operator()`.
 
 ```cpp
 auto id = serializer::tools::getId<TutoTable>(bytes, pos);
-applyId(id, TutoTable(), [&]<typename T>() {
+serializer::tools::applyId(id, TutoTable(), [&]<typename T>() {
   T myType.
   pos = myType.deserialize(mem, pos);
   process(myType);
@@ -80,8 +80,8 @@ Note that the created element can be a pointer, a `shared_ptr`, a `unique_ptr`
 or a normal value.
 
 ```cpp
-auto id = deserializeId(elt);
-tools::createId<TypeTable>(id, elt);
+auto id = serializer::tools::deserializeId(elt);
+serializer::tools::createId<TypeTable>(id, elt);
 ```
 
 ## Managing identifiers for non polymorphic
