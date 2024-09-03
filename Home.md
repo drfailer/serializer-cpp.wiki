@@ -11,3 +11,4 @@ hand.
 
 * [tutorial](tutorials/tutorials)
 * [reference](reference/reference)
+* [doxygen documentation](https://drfailer.github.io/serializer/) (thanks [doxygen-awesome](https://jothepro.github.io/doxygen-awesome-css/) for the theme)
