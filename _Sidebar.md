@@ -6,6 +6,5 @@
   - [Pointers](pointers)
   - [Serializing dynamic arrays](arrays)
   - [Serializing external types](external-types)
-  - [Using identifiers](identifiers)
   - [No macros](no-macros)
 
