@@ -6,4 +6,4 @@
 * [Super](super)
 * [Type table and identifiers](identifiers)
 * [Serializer functions](functions)
-* [Bind](bind)
+* [Bind interface](https://github.com/drfailer/serializer-cpp/wiki/Bind-interface)
