@@ -22,3 +22,5 @@ class Pointers {
     std::unique_ptr<int> unique_ = nullptr;
 };
 ```
+
+**Warn**: no verification is made for recursive pointers. This case has to be handled manually, an example is shown in the [reference](https://github.com/drfailer/serializer-cpp/wiki/Serializer-functions)
