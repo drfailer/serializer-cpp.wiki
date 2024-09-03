@@ -1,6 +1,6 @@
 # Reference
 
-* [serialize macros](macros)
+* [Serialize Macros](https://github.com/drfailer/serializer-cpp/wiki/Serialize-Macros)
 * [serializer](serializer)
 * [serialize functions](serialize-functions)
 * [Super](super)
