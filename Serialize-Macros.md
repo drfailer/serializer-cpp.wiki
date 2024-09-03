@@ -1,4 +1,4 @@
-# Serialize Macros
+## Purpose of the macros
 
 The serialize macros are used **in the classes** to generate the code for
 `serialize` and `deserialize` functions in the classes.
