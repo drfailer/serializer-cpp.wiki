@@ -10,5 +10,5 @@
 
 ## Advances features
 
-* [Identifiers](reference/identifiers)
+* [Identifiers](https://github.com/drfailer/serializer-cpp/wiki/Identifiers)
 * [Serializer functions](reference/functions)
