@@ -7,4 +7,5 @@
   - [Serializing dynamic arrays](arrays)
   - [Serializing external types](external-types)
   - [No macros](no-macros)
+- [Reference](reference/reference)
 
